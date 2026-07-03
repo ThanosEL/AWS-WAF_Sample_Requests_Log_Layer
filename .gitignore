@@ -1,0 +1,7 @@
+*.json
+*.log
+.waf_last_run
+.go_last_ts
+errors.log
+.env
+GO/waf-parser
